@@ -1,0 +1,27 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demande de Rendez-vous</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://www.gstatic.com/firebasejs/10.12.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.1/firebase-database.js"></script>
+<script src="firebase-config.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+  <h2>Demande de Rendez-vous</h2>
+
+  <form id="rdvForm">
+    <label>Nom complet :</label>
+    <input type="text" id="nom" required>
+
+    <label>Téléphone :</label>
+    <input type="tel" id="tel" required>
+
+    <button type="submit"><i class="fas fa-paper-plane"></i> Envoyer</button>
+  </form>
+
+</body>
+</html>
